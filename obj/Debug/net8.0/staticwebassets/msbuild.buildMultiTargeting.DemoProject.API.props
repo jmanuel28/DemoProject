@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../build/DemoProject.API.props" />
+</Project>
